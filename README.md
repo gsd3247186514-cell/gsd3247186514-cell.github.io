@@ -7,7 +7,7 @@
 
 ## About
 
-Undergraduate student in digital economics at Chongqing Institute of Foreign Studies, working at the intersection of **causal discovery**, **computational biology**, and **innovation economics**.
+Affiliated with Chongqing Institute of Foreign Studies, working on **causal discovery**, **single-cell genomics**, and **computational biology**.
 
 Current research spans:
 - **Causal skeleton discovery** from single-cell transcriptomics (scCausal — under review at *BioData Mining*)
